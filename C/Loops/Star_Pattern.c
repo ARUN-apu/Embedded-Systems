@@ -13,9 +13,9 @@ int main()
         scanf("%d", &linesOfStar);
         printf("Triangular Star Pattern \n");
 
-        for (int i = 1; i <= linesOfStar; i++)
+        for (int i = 0; i < linesOfStar; i++)
         {
-            for (int j = 1; j <= i; j++)
+            for (int j = 0; j <= i; j++)
             {
                 printf("* ");
             }
@@ -29,9 +29,9 @@ int main()
         scanf("%d", &linesOfStar);
         printf("Reverse Triangular Star Pattern \n");
 
-        for (int i = linesOfStar; i >= 1; i--)
+        for (int i = linesOfStar; i > 0; i--)
         {
-            for (int j = i; j >= 1; j--)
+            for (int j = i; j > 0; j--)
             {
                 printf("* ");
             }

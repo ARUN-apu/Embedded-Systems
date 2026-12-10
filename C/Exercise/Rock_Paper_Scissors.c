@@ -30,24 +30,11 @@ int greater(char c1, char c2)
     {
         return -1;
     }
-    if ((c1 == 'r') && (c2 = 's'))
+    if ((c1 == 'r') && (c2 == 's'))
     {
         return 1;
     }
-    else if ((c1 == 's') && (c2 = 'r'))
-    {
-        return 1;
-    }
-    else
-    {
-        return 0;
-    }
-
-    if ((c1 == 'p') && (c2 = 'r'))
-    {
-        return 1;
-    }
-    else if ((c1 == 'r') && (c2 = 'p'))
+    else if ((c1 == 's') && (c2 == 'r'))
     {
         return 1;
     }
@@ -56,11 +43,24 @@ int greater(char c1, char c2)
         return 0;
     }
 
-    if ((c1 == 's') && (c2 = 'p'))
+    if ((c1 == 'p') && (c2 == 'r'))
     {
         return 1;
     }
-    else if ((c1 == 'p') && (c2 = 's'))
+    else if ((c1 == 'r') && (c2 == 'p'))
+    {
+        return 1;
+    }
+    else
+    {
+        return 0;
+    }
+
+    if ((c1 == 's') && (c2 == 'p'))
+    {
+        return 1;
+    }
+    else if ((c1 == 'p') && (c2 == 's'))
     {
         return 1;
     }

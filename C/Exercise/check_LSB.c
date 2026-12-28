@@ -1,6 +1,6 @@
 #include <stdio.h>
 
-int is_LSB(int n)
+int is_LSB_set(int n)
 {
     return n & 1;
 }
@@ -15,7 +15,7 @@ int main()
         return 1;
     }
 
-    if (is_LSB(n))
+    if (is_LSB_set(n))
     {
         printf("The LSB of number %d is set(1).\n", n);
     }
